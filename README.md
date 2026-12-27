@@ -2,6 +2,8 @@
 
 A **burchain** é a corrente (o registro público) da **burcoin**. A burcoin é a moeda e a carteira; a burchain é o livro onde ficam todas as carteiras, doações e transferências. Só leitura.
 
+> **Aviso:** o nome da carteira e o motivo que você escreve numa transação ficam **públicos para sempre** e **não podem ser apagados**. As mensagens do pombo-correio **não** entram na corrente.
+
 ## Como conferir (1 minuto, sem instalar nada)
 
 ```
